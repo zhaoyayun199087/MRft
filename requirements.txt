@@ -1,0 +1,22 @@
+# vLLM CogAgent 客户端依赖
+requests>=2.31.0
+Pillow>=9.5.0
+pathlib
+
+# 可选：用于图片处理和分析
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# 可选：用于更好的JSON处理
+ujson>=5.8.0
+
+# 可选：用于进度条显示
+tqdm>=4.65.0
+
+# 可选：用于异步请求
+aiohttp>=3.8.0
+asyncio
+
+# 开发和调试工具（可选）
+ipython>=8.14.0
+jupyter>=1.0.0
